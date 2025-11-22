@@ -1,0 +1,15 @@
+{
+  "name": "lovelypdfs-backend",
+  "version": "0.1.0",
+  "private": true,
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "multer": "^1.4.5-lts.1",
+    "pdf-lib": "^1.17.1",
+    "tmp": "^0.2.1"
+  },
+  "scripts": {
+    "dev": "node src/index.js"
+  }
+}
